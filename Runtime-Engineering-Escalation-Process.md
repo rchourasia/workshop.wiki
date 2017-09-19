@@ -1,12 +1,26 @@
+
+***
+
+### Content
+1. [Overview](#overview)
+2. [Escalation Process - Level 1](#process)
+3. [New Escalation Issue Creation on GitHub](#issuecreation)
+4. [Issue Assignment Workflow](#assignment)
+5. [Engineering Escalation Duty Roster](#roster)
+6. [Key Resources](#resources)
+
+<a name="overview"></a>
 # 1. Overview
 The primary objective of this document is to explain the process involved with seeking escalation support from Runtime Engineering. Source of the such could range from reporting a bug of significant impact to an Existing Customer deployment to an issue blocking sale or renewal opportunities.
 
 As the first phase of the new escalation process, new GitHub repository dedicated for escalations is being instituted wherein each new issue reported triggers PagerDuty alerts to On-call Engineering Contacts in the follow-the-Sun model between SFO, Paris & Cambridge timezones, who would then route the issues to appropriate teams. In later phases, more optimizations and automation are targeted to further streamline and optimize the process.
 
+<a name="process"></a>
 # 2. Escalation Process - Level 1
 
 <img src="https://github.com/rchourasia/learn/blob/master/escalationprocess.png" width="100%">
 
+<a name="issuecreation"></a>
 # 3. New Escalation Issue Creation on GitHub
 
 * **Repository** - Create New Issue in [Escalation](https://github.com/docker/escalation/) Repository
@@ -35,6 +49,24 @@ As the first phase of the new escalation process, new GitHub repository dedicate
     * packaging
 * **Logs [Attachment]** - UCP - UCP Support Dumps ; Engine - Engine Logs
 
+<a name="assignment"></a>
 # 4. Issue Assignment Workflow
 
 <img src="https://github.com/rchourasia/learn/blob/master/assignmentworkflow.png" width="100%">
+
+<a name="roster"></a>
+# 5. Engineering Escalation Duty Roster
+* Coverage provided by SFO, Paris & Cambridge teams [Monday - Friday]
+* Hours with **NO on-call coverage**  - Between 5 PM (Pacific) & 11 PM (Pacific)
+* Relies on PagerDuty to trigger and escalate incidents during supported hours
+* [Duty Roster - Living Document](https://docs.google.com/a/docker.com/spreadsheets/d/1Ae20C1RLnG5b_c51aoYmy9wvcXoJf5Ym2sYs55WmGhg/edit?usp=sharing)
+
+
+<a name="resources"></a>
+# 6. Key Resources
+* [PagerDuty](https://docker.pagerduty.com)
+* [GitHub Escalation Repo](https://github.com/docker/escalation/)
+* Engineering Assignments [**To be Used by Leads to route the escalations within engineering**]
+    * [UCP](https://github.com/docker/orca/wiki)
+    * DTR (Viktor to provide)
+    * Engine (Victor to Provide)
